@@ -1,4 +1,3 @@
-Welcome to the GKSocket wiki!
 报文结构
 因为我们推送的消息包含很多重信息，每条报文消息用bulk string或者integer都不能描述清楚，所以规定每条报文都必须是Array的。
 每条报文包含的信息次序是固定的，而不同指令的消息结构是不一样的。
